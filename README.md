@@ -86,3 +86,8 @@ Variables des fichiers `.mat` : `fs` (25 600 Hz), `ipwm`/`ihyst` (courant de pha
 3. **Enveloppe de Hilbert** |i<sub>a</sub>|² comparée à i² comme référence.
 4. **Filtre de Wiener RIF causal** (2048 coefficients, équations de Wiener-Hopf, comme la fonction `rdbstc.m` fournie avec le
    sujet) : appris sur les 5 premières secondes, évalué sur les 5 dernières. Part expliquée η = 1 − E[r²]/E[v²].
+
+## Licence
+
+Le code (`src/`, `notebooks/`) est distribué sous licence [MIT](LICENSE). Les données (`data/`) et l'énoncé (`docs/sujet.pdf`)
+appartiennent à leur auteur (P. Granjon, Grenoble INP – Ense3) et ne sont pas couverts par cette licence.
