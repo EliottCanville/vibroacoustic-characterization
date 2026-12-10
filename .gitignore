@@ -1,0 +1,18 @@
+# Dossier de travail non publié (sources LaTeX, bibliographie, gabarit, brouillons)
+local/
+
+# Sorties régénérées par src/make_figures.py
+figures/
+results/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Système et éditeurs
+.DS_Store
+.vscode/
+.idea/
