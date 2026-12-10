@@ -2,7 +2,7 @@
 
 **MLI ou hystérésis : quelle influence de la commande de l'onduleur sur les vibrations et le bruit d'un moteur ?**
 
-Projet du cours *Monitoring* (3e année, Grenoble INP), réalisé par Clément, Eliott, Kenzo, Abdou et Quentin.
+Projet du cours *Monitoring* (3e année, Grenoble INP), réalisé par Clément Melkior, Eliott Canville, Kenzo Cusinato, Abdourahmane Mbaye et Quentin Dupayage.
 Sujet et données : P. Granjon (Grenoble INP – Ense3).
 
 | Document | Contenu |
